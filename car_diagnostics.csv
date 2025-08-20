@@ -1,0 +1,14 @@
+Car1,RPM,6500
+Car1,CoolantTemp,120
+Car1,EngineLoad,95
+Car2,RPM,3000
+Car2,CoolantTemp,95
+Car2,EngineLoad,50
+Car3,RPM,7000
+Car3,CoolantTemp,130
+Car3,EngineLoad,99
+Car4,RPM,2500
+Car4,CoolantTemp,85
+Car4,EngineLoad,40
+Car5,RPM,4000
+Car5,CoolantTemp,100
